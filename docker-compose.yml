@@ -22,7 +22,8 @@ services:
         cd docs
         bundle check || bundle install
         exec bundle exec jekyll serve --host 0.0.0.0 --port 4000 \
-          --watch --force_polling --livereload --livereload-port 35729
+          --watch --force_polling --livereload --livereload-port 35729 \
+          --baseurl ""
 
 volumes:
   gemas:
