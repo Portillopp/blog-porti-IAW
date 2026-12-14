@@ -15,8 +15,8 @@
 # in the templates via {{ site.myvariable }}.
 title: Blog Porti IAW
  
-baseurl: "/blog-porti-IAW"
-url: "https://Portillopp.github.io"
+baseurl: ""
+url: ""
 
 twitter_username: jekyllrb
 github_username: Portillopp
